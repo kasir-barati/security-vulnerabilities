@@ -16,11 +16,11 @@
 > curl -s -X POST http://localhost:3000/render-unsafe \
 >   -H 'Content-Type: application/json' \
 >   -d '{"template":"<p>Leaked key: {{secrets.apiKey}}</p>"}'
-> 
+>
 > ```
-> 
+>
 > This will print
-> 
+>
 > ```
-> <p>Leaked key: sk_live_EXAMPLE_123</p>% 
+> <p>Leaked key: sk_live_EXAMPLE_123</p>%
 > ```
