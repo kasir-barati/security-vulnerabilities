@@ -1,5 +1,5 @@
 {
-  "name": "tes",
+  "name": "SSTI",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -23,8 +23,15 @@
     "start": "node src/app.js",
     "format": "pnpx prettier . -w -u"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "SSTI",
+    "Server-Side Template Injection",
+    "Express",
+    "Handlebars",
+    "Node.js",
+    "pnpm"
+  ],
+  "author": "Kasir Barati <kasir.barati@gmail.com>",
   "license": "MIT",
   "type": "module",
   "dependencies": {
